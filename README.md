@@ -10,6 +10,59 @@ Gain more practical experience by using this repository that contains a Python W
 1. Enable your [GitHub Copilot service](https://github.com/github-copilot/signup)
 1. Open [this repository with Codespaces](https://codespaces.new/MicrosoftDocs/mslearn-copilot-codespaces-python)
 
+## How to Run This Project
+
+To get started with this project, follow these steps:
+
+1. **Clone the repository**  
+    ```bash
+    git clone <repository-url>
+    cd <project-directory>
+    ```
+
+2. **Install dependencies**  
+    Make sure you have the required package manager (e.g., `npm`, `yarn`, or `pip`).  
+    ```bash
+    npm install
+    # or
+    yarn install
+    # or
+    pip install -r requirements.txt
+    ```
+
+3. **Configure environment variables**  
+    If the project requires environment variables, copy the example file and update it:
+    ```bash
+    cp .env.example .env
+    # Edit .env with your configuration
+    ```
+
+4. **Run the development server**  
+    ```bash
+    npm start
+    # or
+    yarn start
+    # or
+    python main.py
+    ```
+
+5. **Access the application**  
+    Open your browser and navigate to the URL provided in the terminal (commonly `http://localhost:3000` or `http://127.0.0.1:5000`).
+
+6. **Run tests (optional)**  
+    To run the test suite:
+    ```bash
+    npm test
+    # or
+    yarn test
+    # or
+    pytest
+    ```
+
+---
+
+For more details, refer to the documentation or contact the project maintainers.
+
 ## 💪🏽 Exercise
 The current API is not exposing country/{country} which needs to be implemented to list cities. The route should allow only GET HTTP requests with a JSON response providing information from the historical high and low for that country, city, and given month.
 
